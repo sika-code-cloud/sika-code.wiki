@@ -103,6 +103,28 @@ sika:
       fire: true
 mybatis:
   mapper-locations: classpath*:mapper/*.xml
+  
+spring:
+  datasource:
+    type: com.zaxxer.hikari.HikariDataSource
+    dynamic:
+      enable: true
+    hikari:
+      # JDBC 配置(驱动类自动从url的mysql识别,数据源类型自动识别)
+      core:
+        minimum-idle: 10
+        maximum-pool-size: 20
+        auto-commit: true
+        idle-timeout: 600000
+        pool-name: DatebookHikariCP
+        max-lifetime: 1800000
+        connection-timeout: 30000
+        connection-test-query: SELECT 1
+        jdbc-url: jdbc:mysql://rm-wz9632z95v9v65458o.mysql.rds.aliyuncs.com:3306/dq_easy_cloud?useUnicode=true&characterEncoding=utf-8&allowMultiQueries=true&useSSL=false
+        username: dq_easy_cloud
+        password: Easy-cloud
+        driver-class-name:  com.mysql.jdbc.Driver
+
 ```
 
 > BaseEntity
