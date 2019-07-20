@@ -97,8 +97,8 @@ public interface DemoMapper extends BaseMapper<DemoEntity> {
 - 配置mapper-locations
 
 ```
-lxzl:
-  skull:
+sika:
+  code:
     jdbc:
       fire: true
 mybatis:
