@@ -1,4 +1,4 @@
-## [redis](https://github.com/sika-code/sika-code/tree/develop_v2.0.0/sika-code-core/redis)【redis缓存组件】]
+## [redis](https://github.com/sika-code/sika-code/tree/develop_v2.0.0/sika-code-core/redis)【redis缓存组件】
 
 ### What
 
