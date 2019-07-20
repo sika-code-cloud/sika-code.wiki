@@ -234,5 +234,3 @@ public class GenerateCodeApplication {
 
 ---
 
-## [源码](http://192.168.10.199:8041/lxzl/lxzl-skull/tree/master_v4.0.0)
-
