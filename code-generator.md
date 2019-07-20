@@ -192,7 +192,6 @@ public class GenerateCodeApplication {
 2 创建GenerateCodeHandlerCustomer并继承GenerateCodeHandler,重写相关方法
    
    ```
-    import com.lxzl.skull.GenerateCodeHandler;
     
     /**
      * @author daiqi
