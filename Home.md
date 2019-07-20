@@ -97,4 +97,4 @@
 [redis](redis) | redis缓存组件
 [standard-footer](standard-footer) | 基于sika-code-core的标准脚手架组件
 [standard-footer-demo](standard-footer-demo) | 基于standard-footer的示例项目
-[starter](starter) | sika-code的传递依赖组件
+starter| sika-code的传递依赖组件
