@@ -88,13 +88,13 @@
 
 名称 | 备注
 ---|---
-[code-generator](/easy-cloud_v2.x/code-generator) | 代码生成器
-[common](/easy-cloud_v2.x/common) | 不依赖于第三方组件的公共包
-[database](/easy-cloud_v2.x/database) | 数据库组件
-[hutool-starter](/easy-cloud_v2.x/hutool-starter) | hutool传递依赖
-[mq](/easy-cloud_v2.x/mq) | 消息队列公共组件
-[mq-rabbit](/easy-cloud_v2.x/mq-rabbit) | rabbitMq消息队列组件
-[redis](/easy-cloud_v2.x/redis) | redis缓存组件
-[standard-footer](/easy-cloud_v2.x/standard-footer) | 基于easy-cloud-core的标准脚手架组件
-[standard-footer-demo](/easy-cloud_v2.x/standard-footer-demo) | 基于standard-footer的示例项目
-[starter](/easy-cloud_v2.x/starter) | easy-cloud的传递依赖组件
+[code-generator](/sika-code_v2.x/code-generator) | 代码生成器
+[common](/sika-code_v2.x/common) | 不依赖于第三方组件的公共包
+[database](/sika-code_v2.x/database) | 数据库组件
+[hutool-starter](/sika-code_v2.x/hutool-starter) | hutool传递依赖
+[mq](/sika-code_v2.x/mq) | 消息队列公共组件
+[mq-rabbit](/sika-code_v2.x/mq-rabbit) | rabbitMq消息队列组件
+[redis](/sika-code_v2.x/redis) | redis缓存组件
+[standard-footer](/sika-code_v2.x/standard-footer) | 基于sika-code-core的标准脚手架组件
+[standard-footer-demo](/sika-code_v2.x/standard-footer-demo) | 基于standard-footer的示例项目
+[starter](/sika-code_v2.x/starter) | sika-code的传递依赖组件
